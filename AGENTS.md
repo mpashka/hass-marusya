@@ -3,15 +3,17 @@
 Интеграция Home Assistant `marusya_diy` (ставится через HACS): вход в аккаунты Маруси, загрузка
 конфигурации DIY в кабинет и привязка к аккаунту — без мобильного приложения.
 
-- Система вокруг и контракты сервера Маруси — [`docs/external/`](docs/external/index.md).
-- Что интеграция обещает — [`docs/specification/`](docs/specification/index.md).
-- Как устроена — [`docs/implementation/`](docs/implementation/index.md).
+- Система вокруг и контракты сервера Маруси — [`docs/external/`](docs/external/README.md).
+- Что интеграция обещает — [`docs/specification/`](docs/specification/README.md).
+- Как устроена — [`docs/implementation/`](docs/implementation/README.md).
+- Как проверяется — [`docs/testing/`](docs/testing/README.md).
 - Задачи — `docs/requests/<задача>/` (`request.md` + `plan.md`), вне git.
 
 ## llm-wiki-tags
 
-Документация — llm-wiki: `index.md` в каждом значимом каталоге, один факт — одна страница,
-раскладка `docs/external|specification|implementation|testing`. Сквозные понятия связаны тегами
+Документация — llm-wiki: `index.md` в каждом значимом каталоге — только оглавление каталога,
+содержание — в `README.md` рядом; один факт — одна страница, раскладка
+`docs/external|specification|implementation|testing`. Сквозные понятия связаны тегами
 `@tag:<slug>` в коде, документации и диаграммах — реестр [`docs/tags.md`](docs/tags.md), словарь
 [`docs/terms.md`](docs/terms.md). Правила — `.claude/rules/llm-wiki-tags/`.
 

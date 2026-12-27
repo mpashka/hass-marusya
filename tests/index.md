@@ -1,6 +1,6 @@
 # `tests/`
 
-Как проверять — [`../docs/testing/`](../docs/testing/index.md). Запуск: `pytest`.
+Как проверять — [`../docs/testing/`](../docs/testing/README.md). Запуск: `pytest`.
 
 - `fake_marusya.py` — подставной сервер Маруси и кабинета DIY на `aiohttp.web`: сессии, провайдер
   `diy`, `unlink`/`link`, страница выбора, callback, загрузка с проверкой `_csrf_token`.

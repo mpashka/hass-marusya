@@ -4,7 +4,7 @@ tags: "@tag:diy-sync @tag:marusya-api @tag:cabinet @tag:vk-login @tag:hook-token
 
 # `custom_components/marusya_diy/`
 
-Интеграция Home Assistant. Устройство — [`../../docs/implementation/`](../../docs/implementation/index.md).
+Интеграция Home Assistant. Устройство — [`../../docs/implementation/`](../../docs/implementation/README.md).
 
 - `__init__.py` — загрузка, выгрузка и удаление записей.
 - `config_flow.py` — формы: аккаунт колонки, сессия кабинета, reauth обоих, описание устройств.
